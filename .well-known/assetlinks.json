@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.bozkirtakimi.oyun",
+    "sha256_cert_fingerprints": ["AE:AA:F4:5A:81:A1:76:18:24:B5:C9:DF:F1:3C:E1:43:3C:09:0E:06:E9:65:21:C5:54:04:9A:E5:57:35:A5:C1"]
+  }
+}]
